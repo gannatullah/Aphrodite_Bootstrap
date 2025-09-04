@@ -1,0 +1,88 @@
+:root {
+  --primary: #ffe5ec;
+  --secondary: #ffc8dd;
+  --danger: #ff8fab;
+  --success: #f4acb7;
+  --warning: #fb6f92;
+  --beige: #fefae0;
+  --hover: #ffc2d1;
+}
+body {
+  background-color: #fefae0;
+  background-image: url(../images/bg1.jpg);
+}
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+}
+.bg-success {
+  background-color: var(--success) !important;
+  color: #000 !important;
+}
+.text-secondary {
+  color: var(--secondary) !important;
+}
+.text-warning {
+  color: var(--warning) !important;
+}
+.text-danger {
+  color: var(--danger) !important;
+}
+.btn-primary {
+  background-color: var(--primary);
+  border: var(--primary) solid 1px;
+  color: #000;
+}
+.btn-primary:hover {
+  background-color: var(--hover);
+  color: #000;
+  border: var(--hover) solid 1px;
+}
+.text-primary {
+  color: var(--hover) !important;
+}
+.table-primary {
+  --bs-table-bg: var(--primary) !important;
+}
+.list-group-item.active {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #000;
+}
+.progress-bar {
+  background-color: pink !important; /* soft pink */
+  color: black; /* text stays readable */
+}
+
+.btn-outline-primary {
+  color: var(--hover) !important;
+  border-color: var(--hover) !important;
+}
+.btn-outline-primary:hover {
+  color: #fff !important;
+  background-color: var(--hover) !important;
+  border-color: var(--hover) !important;
+}
+
+.border-primary {
+  border-color: var(--hover) !important;
+}
+
+.img-container {
+  height: 300px;
+  overflow: hidden;
+}
+
+.img-container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover; /* crops while keeping proportions */
+}
+/*.navbar-nav .nav-link.active {
+  color: var(--hover);
+}*/
+a {
+  text-decoration: none;
+}
